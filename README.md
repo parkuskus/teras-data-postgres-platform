@@ -1,5 +1,7 @@
 # Teras Data Postgres Platform
 
+![Teras Data workspace home](assets/home.png)
+
 A PostgreSQL connection manager, read-only schema and data viewer, and group-approved asynchronous SQL migration platform. Built with Go and Next.js.
 
 ## Stack and processes
